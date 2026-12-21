@@ -1,0 +1,12 @@
+# Allow only reviewed source formats. Local account data never belongs in Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/Install.ps1
+!/preview.png
+!/launcher/
+!/launcher/*.cs
+!/launcher/*.ps1
+!/launcher/*.py
